@@ -6,6 +6,8 @@ The toolbar icon opens a small control panel for shortcut settings and direct ac
 
 This repository is ready to share on GitHub as source code for collaborators and testers.
 
+Release guide: see [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md).
+
 ## Workspace Layout
 
 The extension source lives in [extension/manifest.json](extension/manifest.json).
