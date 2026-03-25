@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Task Capture",
+  "version": "1.0.0",
+  "description": "Capture a screen area or create a text-only Google Task from the keyboard.",
+  "permissions": [
+    "activeTab",
+    "identity",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "56202052176-di7gp6h87m8jnarcmamsoc51a2pjchfd.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/tasks",
+      "https://www.googleapis.com/auth/drive.file"
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Quick Task Capture",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "capture-task": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Capture task"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "styles.css"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

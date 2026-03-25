@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Task Capture</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <div class="popup__header">
+        <div>
+          <h1 class="popup__title">Quick Task Capture</h1>
+          <p class="popup__subtitle">Shortcuts and Drive access</p>
+        </div>
+      </div>
+
+      <section class="popup__panel" aria-label="Current settings">
+        <div class="popup__meta-row">
+          <span class="popup__meta-label">Current shortcut</span>
+          <span id="shortcut-value" class="popup__meta-value">Loading...</span>
+        </div>
+        <div class="popup__meta-row">
+          <span class="popup__meta-label">Screenshot folder</span>
+          <span id="folder-value" class="popup__meta-value">Quick Task Capture</span>
+        </div>
+      </section>
+
+      <button id="capture-now" class="popup__button popup__button--primary" type="button">
+        Capture now
+      </button>
+
+      <button id="change-shortcut" class="popup__button" type="button">
+        Change keyboard shortcut
+      </button>
+
+      <button id="open-folder" class="popup__button" type="button">
+        Open screenshot folder
+      </button>
+
+      <p id="status" class="popup__status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
